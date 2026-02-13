@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNDERTALE | Персонажи</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__logo-heart">
+        <a href="../index.html">
+          <span>❤</span>
+        </a>
+      </div>
+      <nav class="header__nav">
+        <a href="characters.html" class="nav__link">ПЕРСОНАЖИ</a>
+        <a href="#" class="nav__link">ЛОКАЦИИ</a>
+        <a href="#" class="nav__link">СЕКРЕТЫ</a>
+      </nav>
+    </header>
+    <div id="carousel-wrapper">
+      <main id="carousel">
+        <div class="item" data-position="1">
+          <img src="../images/карта1.jpg" alt="Персонаж 1" />
+        </div>
+        <div class="item" data-position="2">
+          <img src="../images/карта2.jpg" alt="Персонаж 2" />
+        </div>
+        <div class="item" data-position="3">
+          <img src="../images/карта3.jpg" alt="Персонаж 3" />
+        </div>
+        <div class="item" data-position="4">
+          <img src="../images/карта4.jpg" alt="Персонаж 4" />
+        </div>
+        <div class="item" data-position="5">
+          <img src="../images/карта5.jpg" alt="Персонаж 5" />
+        </div>
+        <div class="item" data-position="6">
+          <img src="../images/карта6.jpg" alt="Персонаж 6" />
+        </div>
+        <div class="item" data-position="7">
+          <img src="../images/карта7.jpg" alt="Персонаж 7" />
+        </div>
+        <div class="item" data-position="8">
+          <img src="../images/карта8.jpg" alt="Персонаж 8" />
+        </div>
+      </main>
+    </div>
+
+    <section class="characters-key">
+      <h2 class="characters-key__title">КЛЮЧЕВЫЕ ПЕРСОНАЖИ UNDERTALE</h2>
+
+      <div class="characters-key__row">
+        <div
+          class="character-card"
+          style="--card-height: 120px"
+          data-character-name="Фриск"
+        >
+          <img
+            src="../images/фрис-removebg-preview.png"
+            alt="Фриск"
+            class="character-card__image"
+          />
+          <p class="character-card__name">Фриск</p>
+        </div>
+        <div class="character-card" style="--card-height: 100px">
+          <img
+            src="../images/цветик-removebg-preview.png"
+            alt="Флауи"
+            class="character-card__image"
+          />
+          <p class="character-card__name">Флауи</p>
+        </div>
+        <div class="character-card" style="--card-height: 200px">
+          <img
+            src="../images/тори-removebg-preview.png"
+            alt="Ториэль"
+            class="character-card__image"
+          />
+          <p class="character-card__name">Ториэль</p>
+        </div>
+        <div class="character-card" style="--card-height: 140px">
+          <img
+            src="../images/санс.png"
+            alt="Санс"
+            class="character-card__image"
+          />
+          <p class="character-card__name">Санс</p>
+        </div>
+        <div class="character-card" style="--card-height: 190px">
+          <img
+            src="../images/пап.png"
+            alt="Папирус"
+            class="character-card__image"
+          />
+          <p class="character-card__name">Папирус</p>
+        </div>
+        <div class="character-card" style="--card-height: 230px">
+          <img
+            src="../images/Андайн1.png"
+            alt="Андайн"
+            class="character-card__image"
+          />
+          <p class="character-card__name">Андайн</p>
+        </div>
+        <div class="character-card" style="--card-height: 120px">
+          <img
+            src="../images/альфис-removebg-preview.png"
+            alt="Альфис"
+            class="character-card__image"
+          />
+          <p class="character-card__name">Альфис</p>
+        </div>
+        <div class="character-card" style="--card-height: 200px">
+          <img
+            src="../images/мет-removebg-preview.png"
+            alt="Меттатон"
+            class="character-card__image"
+          />
+          <p class="character-card__name">Меттатон</p>
+        </div>
+      </div>
+
+      <div class="characters-key__row characters-key__row--center">
+        <div class="character-card" style="--card-height: 120px">
+          <img
+            src="../images/чара-черный 1.png"
+            alt="Чара"
+            class="character-card__image character-card__image--dimmed"
+          />
+          <p class="character-card__name character-card__name--hidden">Чара</p>
+        </div>
+
+        <div class="character-card" style="--card-height: 300px">
+          <img
+            src="../images/азгор-removebg-preview.png"
+            alt="Азгор"
+            class="character-card__image"
+          />
+          <p class="character-card__name">Азгор</p>
+        </div>
+
+        <div
+          class="character-card"
+          style="--card-height: 130px; --shift-x: 13px"
+        >
+          <img
+            src="../images/азриель-черный 1.png"
+            alt="Азриэль"
+            class="character-card__image character-card__image--dimmed"
+          />
+          <p class="character-card__name character-card__name--hidden">
+            Азриэль
+          </p>
+        </div>
+      </div>
+      <div class="final-button-container">
+        <button id="final-battle-btn" class="final-battle-btn locked">
+          <span class="final-battle-btn__text">ФИНАЛ</span>
+        </button>
+      </div>
+    </section>
+
+    <div id="character-modal-overlay" class="modal-overlay hidden">
+      <div id="player-hp-display">
+        <div id="player-name-display" class="player-label-text"></div>
+        <div id="player-ur-display" class="player-label-text ur-label"></div>
+        <div id="player-hp-bar-wrapper">
+          <div id="player-hp-fill" class="hp-fill"></div>
+        </div>
+        <div id="player-hp-counter" class="player-label-text"></div>
+      </div>
+      <div id="character-modal" class="character-modal">
+        <h3 id="character-modal-name" class="modal-title"></h3>
+
+        <div class="battle-bars-container">
+          <div class="hp-bar-wrapper">
+            <span class="bar-label">HP</span>
+            <div class="bar-outer hp-bar-color">
+              <div id="hp-bar-fill" class="bar-fill" style="width: 100%"></div>
+            </div>
+          </div>
+          <div class="mercy-bar-wrapper">
+            <span class="bar-label">MERCY</span>
+            <div class="bar-outer mercy-bar-color">
+              <div id="mercy-bar-fill" class="bar-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-header-controls">
+          <div class="controls-right-group">
+            <span id="character-modal-close" class="modal-close-btn">X</span>
+            <span id="modal-audio-toggle" class="audio-icon">🔊</span>
+          </div>
+          <div class="modal-tabs">
+            <button class="tab-button active" data-tab="description">
+              ОПИСАНИЕ
+            </button>
+            <button class="tab-button" data-tab="history">ИСТОРИЯ</button>
+            <button class="tab-button" data-tab="battle">БИТВА</button>
+          </div>
+        </div>
+
+        <div class="modal-content-wrapper">
+          <div id="tab-description" class="tab-content">
+            <div class="description-grid">
+              <div class="description-text-column">
+                <div id="tab-description-text"></div>
+              </div>
+              <div class="description-main-image-column">
+                <img
+                  id="desc-image-main"
+                  src=""
+                  alt="Основной спрайт"
+                  class="tab-image-main"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div id="tab-history" class="tab-content hidden">
+            <div id="tab-history-text"></div>
+            <img
+              id="history-image"
+              src=""
+              alt="Изображение истории"
+              class="history-image"
+            />
+          </div>
+
+          <div id="tab-battle" class="tab-content hidden battle-view">
+            <div class="battle-box">
+              <div class="battle-section">
+                <div id="battle-sprite-wrapper">
+                  <img
+                    id="battle-sprite"
+                    src=""
+                    alt="Спрайт боя"
+                    class="battle-sprite"
+                  />
+                  <video
+                    id="boss-video-element"
+                    class="hidden"
+                    style="width: 100%; height: auto; display: none"
+                    playsinline
+                    loop
+                    muted
+                  ></video>
+                  <div id="slash-gif-container" class="hidden"></div>
+                </div>
+
+                <div
+                  id="monster-dialog-container"
+                  class="monster-dialog-container hidden"
+                >
+                  <div id="monster-dialog-box">
+                    <p id="monster-dialog-text"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="battle-ui">
+              <img
+                id="heart-sprite"
+                class="battle-heart"
+                src="../images/soul.png"
+                alt="Сердце"
+              />
+              <img
+                id="attack-button"
+                src="../images/бой.png"
+                alt="FIGHT"
+                class="battle-option-image fight"
+                data-normal-src="../images/бой.png"
+                data-selected-src="../images/бой2.png"
+              />
+              <img
+                id="mercy-button"
+                src="../images/щ.png"
+                alt="MERCY"
+                class="battle-option-image mercy"
+                data-normal-src="../images/щ.png"
+                data-selected-src="../images/щ2.png"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-overlay" class="modal-overlay hidden">
+      <div class="modal-confirmation ending-modal-style">
+        <p id="modal-text" class="modal-text"></p>
+        <div id="modal-button-group" class="modal-button-group">
+          <button id="modal-close-btn" class="modal-btn">ОК</button>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="game-over-video-container"
+      class="hidden"
+      style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1000;
+        background-color: black;
+      "
+    >
+      <video
+        id="game-over-video"
+        controls="false"
+        autoplay
+        muted
+        style="width: 100%; height: 100%; object-fit: cover"
+      ></video>
+    </div>
+
+    <div id="floweyDeathVideoContainer" class="hidden">
+      <div
+        id="video-shield"
+        style="
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          z-index: 10000;
+        "
+      ></div>
+
+      <video id="floweyDeathVideo" preload="auto" playsinline>
+        <source src="../videos/флауисмерть.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div
+      id="final-intro-overlay"
+      class="modal-overlay hidden"
+      style="z-index: 9999; background: #000"
+    >
+      <video
+        id="final-intro-video"
+        style="width: 100%; height: 100%; object-fit: contain"
+      ></video>
+    </div>
+
+    <script src="../scripts/characters.js" type="module"></script>
+    <script src="../scripts/characterData.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,1472 @@
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: "Press Start 2P", monospace;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  overflow-x: hidden;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.header__logo-heart span {
+  color: #ff0000;
+  font-size: 50px;
+  text-shadow:
+    1px 1px 0 #ff0000,
+    -1px -1px 0 #ff0000,
+    1px -1px 0 #ff0000,
+    -1px 1px 0 #ff0000;
+  transition: transform 0.2s ease-in-out;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.header__logo-heart span:hover {
+  transform: scale(1.2);
+}
+
+.header__nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav__link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+  letter-spacing: -1px;
+  transition: color 0.2s;
+}
+
+.nav__link:hover {
+  color: #ff0000;
+}
+
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 20vh;
+}
+
+.main-logo {
+  max-width: 1200px;
+  width: 80%;
+  height: auto;
+  display: block;
+  position: relative;
+  margin: 0 auto;
+}
+
+#intro-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1000;
+  background-color: #000;
+  display: block;
+}
+
+.fullscreen-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#skip-prompt {
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  color: #ffffff;
+  font-size: 14px;
+  text-shadow: 2px 2px #000000;
+}
+
+#start-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #000;
+  z-index: 2000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.start-prompt {
+  color: #ffffff;
+  font-size: 48px;
+  text-shadow:
+    0 0 5px #ff0000,
+    0 0 10px #ff0000,
+    0 0 15px #ff0000;
+  animation: shadow-pulse 2s ease-in-out infinite;
+}
+
+@keyframes shadow-pulse {
+  0%,
+  100% {
+    text-shadow:
+      0 0 5px #ff0000,
+      0 0 10px #ff0000,
+      0 0 15px #ff0000;
+  }
+  50% {
+    text-shadow:
+      0 0 15px #ff0000,
+      0 0 30px #ff0000,
+      0 0 45px #ff0000;
+  }
+}
+
+.intro-finished body > *:not(#intro-container):not(#start-screen):not(script) {
+  display: initial;
+}
+
+.intro-finished .header {
+  display: flex;
+}
+.intro-finished .main-content {
+  display: flex;
+}
+.intro-finished .content-section {
+  display: block;
+}
+
+.content-section {
+  padding: 80px 40px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1400px;
+  margin: 20vh auto 0 auto;
+  text-align: center;
+  display: block;
+}
+
+.endings__title {
+  color: #ffffff;
+  font-size: 32px;
+  margin-bottom: 10vh;
+  text-shadow: 2px 2px #ff0000;
+}
+
+.endings__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.endings__image-placeholder {
+  width: 800px;
+  max-width: 90%;
+  height: 450px;
+  background-color: #cccccc;
+  margin-bottom: 10vh;
+  box-shadow: 0 0 0 10px #ffffff;
+}
+
+.endings__video-player {
+  width: 1200px;
+  max-width: 95%;
+  height: 500px;
+  background-color: #000000;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+.endings__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 920px;
+  margin: 50px auto 0 auto;
+}
+
+.endings__link {
+  font-size: 26px;
+  text-decoration: none;
+  color: #ffffff;
+  transition:
+    color 0.2s,
+    transform 0.2s,
+    text-shadow 0.3s;
+  display: block;
+}
+
+.endings__link--left {
+  text-align: left;
+  color: #ff0000;
+  text-shadow:
+    0 0 5px #ff0000,
+    0 0 15px #ff0000,
+    0 0 25px #ff0000;
+}
+
+.endings__link--left:hover {
+  text-shadow:
+    0 0 10px #ff0000,
+    0 0 30px #ff0000,
+    0 0 50px #ff0000;
+}
+
+.endings__link--right {
+  text-align: right;
+  color: #ffff00;
+  text-shadow:
+    0 0 5px #ffff00,
+    0 0 15px #ffff00,
+    0 0 25px #ffff00;
+}
+
+.endings__link--right:hover {
+  text-shadow:
+    0 0 10px #ffff00,
+    0 0 30px #ffff00,
+    0 0 50px #ffff00;
+}
+
+.endings__link--center {
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-color: #ffffff;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 5px;
+  display: inline-block;
+}
+
+.endings__link--center:hover {
+  transform: scale(1.05);
+}
+
+#modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.9);
+  z-index: 10001;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: default;
+}
+
+#ending-modal,
+.modal-confirmation.ending-modal-style {
+  background-color: #000;
+  color: #fff;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 5px #000;
+  padding: 30px 40px;
+  max-width: 80vw;
+  min-width: 300px;
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#ending-modal button,
+.modal-confirmation.ending-modal-style button {
+  padding: 0;
+  width: 60px;
+  height: 60px;
+  border: 3px solid #fff;
+  cursor: pointer;
+  background: none;
+  color: #fff;
+  font-family: monospace;
+  font-size: 20px;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 50px;
+}
+
+#modal-button-group {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+#modal-text {
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+
+.main-content--characters {
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  padding-top: 5vh;
+  flex-direction: column;
+}
+
+.characters-image {
+  max-width: 800px;
+  width: 90%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.characters-text {
+  color: #ffffff;
+  font-size: 24px;
+  margin-top: 30px;
+  font-style: italic;
+  text-shadow: 1px 1px 0 #ffffff;
+}
+
+#carousel-wrapper {
+  height: 900px;
+  width: 80vw;
+  margin: 50px auto 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+main#carousel {
+  width: 100%;
+  height: 80%;
+  margin-bottom: 20vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  perspective: 700px;
+  --items: 8;
+  --middle: 4;
+  --position: 1;
+}
+
+div.item {
+  position: absolute;
+  width: 300px;
+  height: 700px;
+  --r: calc(var(--position) - var(--offset));
+  --abs: max(calc(var(--r) * -1), var(--r));
+  transition: all 0.25s ease-in-out;
+  transform: rotateY(calc(-10deg * var(--r)))
+    translateX(calc(-300px * var(--r)));
+  z-index: calc((var(--position) - var(--abs)));
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+div.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+div.item:nth-of-type(1) {
+  --offset: 1;
+}
+div.item:nth-of-type(2) {
+  --offset: 2;
+}
+div.item:nth-of-type(3) {
+  --offset: 3;
+}
+div.item:nth-of-type(4) {
+  --offset: 4;
+}
+div.item:nth-of-type(5) {
+  --offset: 5;
+}
+div.item:nth-of-type(6) {
+  --offset: 6;
+}
+div.item:nth-of-type(7) {
+  --offset: 7;
+}
+div.item:nth-of-type(8) {
+  --offset: 8;
+}
+
+.characters-key {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+  text-align: center;
+  background-image: url("../images/Frame 2.png");
+}
+
+.characters-key__title {
+  color: #ffffff;
+  font-size: 48px;
+  text-shadow: 2px 2px #ff0000;
+  margin-bottom: 100px;
+}
+
+.characters-key__row {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+  margin-bottom: 50px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.characters-key__row--center {
+  justify-content: center;
+  gap: 100px;
+}
+
+.character-card__image {
+  image-rendering: pixelated;
+  display: block;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  max-height: var(--card-height, 150px);
+  margin-bottom: 10px;
+  transform: translateX(var(--shift-x, 0));
+  cursor: pointer;
+}
+
+.character-card__name--hidden {
+  opacity: 0;
+}
+
+.character-card__image--dimmed {
+  opacity: 0.1;
+  transition: opacity 0.3s ease;
+}
+
+.name-spared {
+  color: gold;
+  font-weight: bold;
+}
+
+.character-card.locked {
+  opacity: 0.5;
+  filter: grayscale(100%) brightness(50%);
+  transition:
+    opacity 0.3s,
+    filter 0.3s;
+  position: relative;
+}
+
+.character-card:not(.locked) {
+  opacity: 1;
+  filter: none;
+  pointer-events: auto;
+}
+
+#battle-blocker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  pointer-events: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#battle-blocker::before {
+  content: "✖";
+  position: absolute;
+  font-size: 5em;
+  opacity: 0.5;
+  color: red;
+}
+
+#character-modal-overlay {
+  z-index: 10000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#character-modal-overlay.hide-cursor {
+  cursor: none;
+}
+
+#player-hp-display {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+  transform: translateY(-50%);
+  height: 340px;
+  width: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border: none;
+}
+
+#player-hp-bar-wrapper {
+  width: 30px;
+  height: 300px;
+  border: 3px solid white;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+#player-name-display,
+#player-hp-counter,
+#player-ur-display {
+  padding: 5px;
+  color: white;
+  font-size: 14px;
+  text-align: center;
+  width: 100%;
+}
+
+.character-modal {
+  /* Фиксированные размеры */
+  width: 1200px;
+  height: 800px;
+
+  /* Центрирование окна */
+  position: fixed; /* Или absolute, если родитель позволяет */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  background-color: #000000;
+  border: 5px solid #ffffff;
+  box-sizing: border-box;
+  font-family: monospace;
+
+  /* Убираем max-width/height, так как теперь размер жесткий */
+}
+
+.modal-title {
+  color: #ffffff;
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.modal-header-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #ffffff;
+}
+
+.hidden-controls {
+  display: none !important;
+}
+
+.modal-close-btn {
+  font-size: 32px;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 0 15px;
+}
+
+.modal-tabs {
+  display: flex;
+}
+
+.tab-button {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: border-bottom 0.2s;
+}
+
+.tab-button.active {
+  border-bottom: 3px solid #ffff00;
+  font-weight: bold;
+}
+
+.tab-button.spared {
+  text-decoration: line-through;
+  cursor: not-allowed;
+  opacity: 0.5;
+  pointer-events: none;
+}
+.controls-right-group {
+  display: flex;
+  align-items: center; /* Центрируем по вертикали */
+  gap: 15px; /* Расстояние между динамиком и X */
+  padding-right: 15px;
+}
+
+.audio-icon {
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+  /* Делаем эмодзи белым через фильтры */
+  filter: grayscale(1) brightness(2) contrast(10);
+  transition:
+    transform 0.1s ease,
+    opacity 0.2s;
+}
+
+.audio-icon:hover {
+  opacity: 0.8;
+}
+
+/* Когда звук выключен, сделаем его чуть серым */
+.audio-muted {
+  filter: grayscale(1) brightness(1);
+  opacity: 0.5;
+}
+
+.modal-close-btn {
+  font-size: 32px;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+}
+.flowey-dialog-container {
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  z-index: 1000;
+}
+
+#flowey-dialog-box {
+  background-color: white;
+  border: 3px solid black;
+  padding: 15px;
+  height: 100px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+#flowey-dialog-text {
+  margin: 0;
+  font-family: "Determination Mono", monospace;
+  font-size: 18px;
+  color: black;
+  white-space: pre-wrap;
+}
+
+.modal-content-wrapper {
+  height: calc(100% - 100px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.modal-content-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.tab-content {
+  color: #ffffff;
+  font-family: "Press Start 2P", monospace;
+  line-height: 1.4;
+
+  min-height: 100%;
+  box-sizing: border-box;
+}
+
+.tab-content p {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+#tab-description-text p {
+  font-size: 24px;
+}
+
+#tab-history {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  position: relative;
+}
+
+#tab-history-text {
+  flex-grow: 1;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+#history-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  bottom: 20px;
+  z-index: 0;
+  opacity: 0.8;
+}
+
+.description-grid {
+  display: flex;
+  gap: 20px;
+  height: 100%;
+}
+
+.description-text-column {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#tab-description {
+  height: 100%;
+}
+
+.description-main-image-column {
+  width: 40%;
+  display: flex;
+  justify-content: flex-end;
+  height: 100%;
+}
+
+.tab-image-main {
+  image-rendering: pixelated;
+  max-height: 80%;
+  max-width: 100%;
+  width: auto;
+  display: block;
+  margin-top: 10px;
+}
+
+.flowey-modal-style .tab-image-main {
+  transform: scale(0.6);
+  margin-top: -40px;
+}
+
+.sans-modal-style .tab-image-main {
+  transform: scale(0.8);
+}
+
+.alphys-modal-style .tab-image-main {
+  max-height: 70%;
+  max-width: 100%;
+  transform: scale(0.8);
+}
+
+.mettaton-modal-style .tab-image-main {
+  max-height: 70%;
+  max-width: 100%;
+  transform: scale(0.9);
+}
+
+.asgore-modal-style .tab-image-main {
+  max-height: 50%;
+  transform: scale(1.2) translateY(30px) translateX(-40px);
+}
+
+.battle-view {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 10px 0 30px 0;
+  box-sizing: border-box;
+}
+
+.battle-box {
+  background-color: #000000;
+  width: 90%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+#slash-gif-container {
+  position: absolute;
+  top: 100px;
+  width: 50%;
+  height: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+#battle-sprite-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  height: auto;
+}
+
+.sans-modal-style #battle-sprite {
+  transform: scale(1.5);
+}
+.papyrus-modal-style #battle-sprite {
+  transform: scale(0.85);
+}
+.undyne-modal-style #battle-sprite {
+  transform: scale(0.8);
+}
+.mettaton-modal-style #battle-sprite {
+  transform: scale(0.8) translateY(50px);
+}
+.toriel-battle-mode #battle-sprite {
+  transform: scale(1.2) translateY(-30px);
+}
+
+.asgore-battle-mode #battle-sprite {
+  transform: scale(0.85) translateY(250px);
+}
+
+.battle-section {
+  position: relative;
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: flex-end;
+  width: 100%;
+  margin-top: -20px;
+  min-height: 250px;
+}
+
+/* По умолчанию скрываем все боковые рамки */
+
+.battle-sprite {
+  position: static;
+  max-width: 100%;
+  height: auto;
+}
+
+.monster-dialog-container {
+  position: absolute;
+  right: -5%;
+  bottom: 50%;
+  width: 40%;
+  max-width: 400px;
+  padding: 0.5rem 0.75rem;
+  z-index: 5;
+}
+
+#monster-dialog-box {
+  background-color: white;
+  border: 3px solid black;
+  padding: 10px;
+  height: auto;
+  min-height: 50px;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+}
+
+#monster-dialog-text {
+  margin: 0;
+  font-size: 20px;
+  color: black;
+}
+
+.flowey-battle-mode #battle-sprite {
+  transform: translateY(-100px) !important;
+}
+
+.spared-sprite-scale {
+  transform: scale(1.05);
+  image-rendering: pixelated;
+}
+
+.battle-ui {
+  position: relative;
+  overflow: visible !important;
+  display: flex;
+  justify-content: space-between;
+  width: 0%;
+  padding: 0 40px;
+  align-items: flex-end;
+  height: 100px;
+}
+
+#heart-sprite {
+  z-index: 999;
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  /* Убираем все дефолтные позиционирования, их даст resetHeartPosition */
+  margin: 0;
+  padding: 0;
+  transform: none !important;
+  will-change: left, top;
+}
+#character-modal.asgore-large #heart-sprite {
+  display: block; /* Убеждаемся, что сердце не скрыто */
+}
+.battle-option-image {
+  height: 45px;
+  width: auto;
+  image-rendering: pixelated;
+}
+
+.fireball-attack-sprite {
+  position: absolute;
+  width: 50px;
+  height: 60px;
+  z-index: 900;
+  pointer-events: none;
+}
+/* Специфичный класс для костей Папируса */
+.bone-attack-sprite {
+  /* Поворачиваем спрайт на 90 градусов по часовой стрелке */
+  transform: rotate(90deg);
+
+  /* Если кость должна быть горизонтальной, меняем размеры */
+  width: 80px !important;
+  height: 30px !important;
+
+  image-rendering: pixelated;
+  /* Добавляем transition, если хотим, чтобы она плавно появлялась уже повернутой */
+  transition: opacity 1.5s ease-in;
+}
+.spear-attack-sprite {
+  /* Поворачиваем спрайт на 90 градусов по часовой стрелке */
+
+  /* Если кость должна быть горизонтальной, меняем размеры */
+  width: 30px !important;
+  height: 110px !important;
+  image-rendering: pixelated;
+  /* Добавляем transition, если хотим, чтобы она плавно появлялась уже повернутой */
+  transition: opacity 1.5s ease-in;
+}
+.spear-aiming-attack {
+  transform-origin: center center;
+  z-index: 10; /* Чтобы копья были над интерфейсом, если нужно */
+  pointer-events: none; /* Чтобы клики по ним не мешали игре */
+}
+.battle-bars-container {
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 900px;
+  margin: 10px auto;
+  padding: 0 10px;
+}
+
+.hp-bar-wrapper,
+.mercy-bar-wrapper {
+  display: flex;
+  align-items: center;
+  width: 45%;
+}
+
+.bar-label {
+  font-family: monospace;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  margin-right: 8px;
+  white-space: nowrap;
+}
+
+.bar-outer {
+  flex-grow: 1;
+  height: 18px;
+  border: 2px solid white;
+  position: relative;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: width 0.3s ease-out;
+}
+
+.hp-bar-color,
+.mercy-bar-color {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+#hp-bar-fill {
+  background-color: #00ff00;
+}
+#mercy-bar-fill {
+  background-color: #ffff00;
+}
+/* Специальный режим для Азгора: центрируем содержимое */
+.battle-bars-container.asgore-bars-mode,
+.battle-bars-container.omega-bars-mode {
+  justify-content: center !important;
+}
+
+/* Увеличиваем HP и скрываем Mercy, когда активен режим Азгора */
+.asgore-bars-mode .hp-bar-wrapper {
+  width: 80% !important;
+  flex: 0 1 80%;
+}
+
+#character-modal.asgore-large {
+  max-width: 1600px !important;
+  transition: none !important;
+  width: 95vw !important; /* Используем ширину вьюпорта */
+}
+.asgore-bars-mode .mercy-bar-wrapper,
+.omega-bars-mode .mercy-bar-wrapper {
+  display: none !important;
+}
+
+/* Убеждаемся, что кнопка пощады не занимает места */
+.asgore-large .battle-option-item.mercy {
+  display: none !important;
+}
+/* Гарантированное скрытие элементов управления */
+.hidden-controls {
+  display: none !important;
+}
+#floweyDeathVideoContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.3s ease;
+}
+
+#floweyDeathVideoContainer.hidden {
+  display: none;
+  opacity: 0;
+}
+
+#floweyDeathVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.blue-bone {
+  position: absolute;
+  width: 80px;
+  height: 30px;
+  background-image: url("../images/костясин.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: 9999;
+}
+.bomb-blast {
+  pointer-events: none;
+  border: 2px solid white;
+  box-shadow: 0 0 15px yellow;
+}
+/* Контейнер */
+.final-button-container {
+  display: flex;
+  justify-content: center;
+  padding: 10px 0 50px;
+}
+
+/* Базовый стиль кнопки */
+.final-battle-btn {
+  background: black;
+  border: 12px solid white;
+  padding: 40px 120px;
+  cursor: pointer;
+  position: relative;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.final-battle-btn__text {
+  color: white;
+  font-family: "Press Start 2P", cursive;
+  font-size: 80px;
+  letter-spacing: 15px;
+}
+
+.final-battle-btn::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  border: 6px solid white;
+}
+
+/* --- СОСТОЯНИЕ: ЗАБЛОКИРОВАНО (по умолчанию) --- */
+.final-battle-btn.locked {
+  border-color: #444; /* Темно-серый */
+  cursor: pointer;
+  filter: grayscale(1) brightness(0.5); /* Затенение */
+  pointer-events: auto; /* Оставляем клик, чтобы показать сообщение */
+}
+
+.final-battle-btn.locked .final-battle-btn__text {
+  color: #444;
+}
+
+.final-battle-btn.locked::after {
+  border-color: #444;
+}
+
+/* Убираем эффекты наведения для заблокированной кнопки */
+.final-battle-btn.locked:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* --- СОСТОЯНИЕ: РАЗБЛОКИРОВАНО (когда все пройдены) --- */
+.final-battle-btn.unlocked:hover {
+  border-color: #ffff00;
+  transform: scale(1.1);
+  box-shadow: 0 0 50px rgba(255, 255, 0, 0.5);
+}
+.final-battle-btn.unlocked:hover .final-battle-btn__text {
+  color: #ffff00;
+}
+
+#final-intro-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw; /* На всю ширину экрана */
+  height: 100vh; /* На всю высоту экрана */
+  background-color: black;
+  z-index: 10000; /* Выше, чем обычный экран смерти (9999) */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.3s ease;
+}
+
+#final-intro-overlay.hidden {
+  display: none;
+  opacity: 0;
+  pointer-events: none;
+}
+
+#final-intro-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Сохраняет пропорции видео */
+  background: black;
+}
+
+/* Полный экран для Омега Флауи */
+#character-modal.omega-fullscreen {
+  width: 1261px !important;
+  height: 936px !important;
+  background-color: #000000;
+  border: none;
+}
+@keyframes fireballPulse {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 5px red) brightness(1);
+  }
+  50% {
+    transform: scale(1.3); /* Увеличиваем на 15% */
+    filter: drop-shadow(0 0 20px orange) brightness(1.2); /* Усиливаем свечение */
+  }
+
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 5px red) brightness(1);
+  }
+}
+
+.omega-fireball {
+  width: 130px !important;
+  height: 150px !important;
+  /* Название анимации | время | бесконечно | плавно */
+  animation: fireballPulse 0.6s infinite ease-in-out;
+  z-index: 1000;
+}
+/* Скрываем кнопку Mercy в самом модале */
+.omega-fullscreen .battle-option-item.act,
+.omega-fullscreen .battle-option-item.item,
+.omega-fullscreen .battle-option-item.mercy {
+  display: none !important;
+}
+
+/* Убеждаемся, что контейнер кнопок не ломает верстку */
+.omega-fullscreen .battle-options {
+  justify-content: center !important;
+}
+.omega-fullscreen .modal-title {
+  font-size: 0px;
+
+  margin-bottom: 0px;
+}
+.omega-fullscreen .modal-content-wrapper,
+.omega-fullscreen .battle-box,
+.omega-fullscreen .battle-section {
+  overflow: visible !important;
+}
+
+/* Фикс для самого видео, чтобы оно не сжималось браузером */
+.omega-fullscreen .battle-bars-container {
+  top: 100px;
+  position: relative;
+  z-index: 10; /* Полоска HP будет поверх видео */
+  pointer-events: none; /* Чтобы полоска не мешала кликать, если нужно */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.omega-fullscreen .hp-bar-wrapper {
+  width: 80% !important;
+  flex: 0 1 80%;
+}
+
+/* Жесткое позиционирование кнопки для Омеги */
+.omega-fullscreen #attack-button {
+  position: fixed !important; /* Фиксируем относительно экрана, а не контейнера */
+
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+
+  z-index: 99999 !important; /* Максимальный приоритет */
+
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Анимация появления */
+.omega-fullscreen #attack-button.ready-to-appear {
+  /* Используем переменную, по умолчанию 1s */
+  animation: omegaAttackTimer var(--omega-time, 1s) forwards !important;
+}
+@keyframes omegaAttackTimer {
+  0%,
+  95% {
+    opacity: 0;
+    pointer-events: none;
+  }
+  100% {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+/* Класс для временного показа полоски */
+.omega-fullscreen .battle-bars-container.show-hp {
+  opacity: 1;
+}
+/* Настройка самого видео */
+#boss-video-element {
+  object-fit: contain;
+  position: relative;
+  z-index: 0;
+}
+
+.battle-heart.omega-heart {
+  z-index: 999 !important;
+  pointer-events: none !important;
+  display: block !important;
+  /* Убрали !important и visibility: visible, 
+     чтобы JS мог скрывать сердце на кнопке */
+}
+.omega-fullscreen .battle-view,
+.omega-fullscreen .battle-ui {
+  position: relative !important;
+  overflow: visible !important;
+}
+/* Оверлей предупреждения */
+#omega-warning-overlay {
+  position: absolute;
+  top: 0;
+  left: -1px;
+  width: 1264px !important;
+  height: 936px !important;
+  background-color: black;
+  z-index: 10000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: warningFlashDynamic 2s infinite;
+}
+
+@keyframes warningFlashDynamic {
+  0% {
+    background-color: rgba(0, 0, 0, 1);
+  }
+  50% {
+    background-color: var(--warning-glow);
+  } /* Цвет меняется через JS */
+  100% {
+    background-color: rgba(0, 0, 0, 1);
+  }
+}
+
+#omega-warning-overlay .warning-text {
+  font-family: "Fixedsys", "Courier New", monospace;
+  font-size: 80px;
+  font-weight: bold;
+  /* Цвет теперь задается в JS через инлайновый стиль */
+}
+#target-soul-sprite {
+  animation: soulPulse 2s infinite ease-in-out;
+}
+@keyframes finaleSoulPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+    filter: brightness(0.8) drop-shadow(0 0 5px var(--soul-color));
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+    filter: brightness(1.2) drop-shadow(0 0 15px var(--soul-color));
+  }
+}
+#soul-timer {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  /* Используем классические шрифты Undertale */
+
+  font-size: 80px; /* Сделали больше */
+  color: white;
+  z-index: 99999;
+  image-rendering: pixelated;
+  pointer-events: none;
+  text-shadow: 4px 4px 0px #000; /* Более глубокая тень для стиля */
+}
+/* Класс для кнопки ACT внутри поля */
+.act-projectile {
+  z-index: 10002;
+}
+.blue-bone.omega-bone {
+  width: 150px; /* Увеличиваем ширину */
+  height: 30px; /* Увеличиваем высоту */
+  background-image: url("../images/КостьФлауи.png"); /* Твой новый путь к картинке */
+  background-size: 100% 100%;
+  /* Делаем кость ярко-синей (как в Undertale) */
+  filter: drop-shadow(0 0 5px #00a2ff) sepia(100%) saturate(500%)
+    hue-rotate(190deg);
+}
+/* --- СТИЛИ ДЛЯ ВТОРОЙ ДУШИ (ОРАНЖЕВАЯ) --- */
+
+/* Оранжевый огонь */
+.fireball-attack-sprite.omega-orange-fire {
+  width: 200px; /* Размер огня */
+  height: 200px;
+  filter: drop-shadow(0 0 8px #ff8c00); /* Оранжевое свечение */
+  animation: spinFire 5s linear infinite; /* Вращение */
+}
+
+/* Хилка для оранжевой души (например, перчатка) */
+.fireball-attack-sprite.omega-orange-heal {
+  width: 200px; /* Размер хилки */
+  height: 200px;
+  filter: drop-shadow(
+    0 0 5px #00ff00
+  ); /* Зеленое свечение (показывает, что лечит) */
+  animation: floatingHeal 1s ease-in-out infinite alternate;
+}
+
+/* Анимация вращения для огня */
+@keyframes spinFire {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Анимация покачивания для хилки */
+@keyframes floatingHeal {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-5px);
+  }
+}
+
+/* Синяя фаза - Вращающаяся туфля (урон) */
+.fireball-attack-sprite.omega-blue-fire {
+  width: 100px;
+  height: 100px;
+  filter: drop-shadow(0 0 8px #4287f5); /* Синее свечение */
+  animation: spinFire 5s linear infinite;
+}
+
+/* Синяя фаза - Лечащая туфля */
+.fireball-attack-sprite.omega-blue-heal {
+  width: 100px;
+  height: 100px;
+  filter: drop-shadow(0 0 5px #00ff00); /* Зеленое свечение */
+  animation: floatingHeal 1s ease-in-out infinite alternate;
+}
+/* Специальный класс для финала, который сбрасывает общие размеры спрайтов */
+.fireball-attack-sprite.finale-heal {
+  width: auto !important;
+  height: auto !important;
+}
+/* В самый конец твоего CSS файла */
+img.fireball-attack-sprite.finale-heal {
+  width: auto !important;
+  height: auto !important;
+  max-width: none !important;
+}

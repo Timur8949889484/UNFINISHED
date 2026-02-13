@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNDERTALE Fan Page</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="start-screen">
+      <p class="start-prompt">НАЖМИТЕ, ЧТОБЫ НАЧАТЬ</p>
+    </div>
+    <div id="intro-container">
+      <video id="intro-video" class="fullscreen-video">
+        <source src="videos/intro.mp4" type="video/mp4" />
+        Ваш браузер не поддерживает тег video.
+      </video>
+
+      <div id="skip-prompt" class="skip-text hidden">
+        НАЖМИТЕ ENTER, ЧТОБЫ ПРОПУСТИТЬ
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="header__logo-heart">
+        <a href="index.html">
+          <span>❤</span>
+        </a>
+      </div>
+      <nav class="header__nav">
+        <a href="htmls/characters.html" class="nav__link">ПЕРСОНАЖИ</a>
+        <a href="#" class="nav__link">ЛОКАЦИИ</a>
+        <a href="#" class="nav__link">СЕКРЕТЫ</a>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <img
+        src="images/undertale_logo.png"
+        alt="Логотип UNDERTALE"
+        class="main-logo"
+      />
+    </main>
+    <section id="endings-section" class="content-section">
+      <h2 class="endings__title">ВЫ МОЖЕТЕ ПРОЙТИ ИГРУ НА 3 КОНЦОВКИ</h2>
+      <div class="endings__container">
+        <video
+          id="endings-video"
+          class="endings__video-player"
+          autoplay
+          loop
+          muted
+          playsinline
+          disablePictureInPicture
+        >
+           
+          <source src="videos/videoplayback.mp4" type="video/mp4" />
+           Ваш браузер не поддерживает тег video.        
+        </video>
+        <div class="endings__nav">
+          <a
+            href="#genocide"
+            class="endings__link endings__link--left nav__link"
+            >ГЕНОЦИД</a
+          >
+          <a
+            href="#neutral"
+            class="endings__link endings__link--center nav__link"
+            >НЕЙТРАЛЬНАЯ</a
+          >
+          <a
+            href="#pacifist"
+            class="endings__link endings__link--right nav__link"
+            >ПАЦИФИСТ</a
+          >
+        </div>
+      </div>
+
+      <div id="modal-overlay" class="hidden">
+        <div id="ending-modal">
+          <p id="modal-text"></p>
+          <button id="modal-close-btn">ОК</button>
+        </div>
+      </div>
+    </section>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
